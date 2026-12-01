@@ -18,7 +18,7 @@ Danach:
 
 ## Updates
 
-Nichts zu tun. Die App prüft beim Start und alle 3 Stunden, ob es eine neue Version gibt.
+Nichts zu tun. Die App prüft bei jedem Start, ob es eine neue Version gibt.
 Sie installiert das Update, sobald gerade keine Zeit läuft und kein Fenster offen ist, und startet sich neu.
 Manuell: Einstellungen → Updates → „Nach Updates suchen“.
 
